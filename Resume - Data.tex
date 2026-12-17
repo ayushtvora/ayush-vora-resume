@@ -189,7 +189,7 @@
     \section{Skills}
         \begin{onecolentry}
         \begin{highlights}
-            \item \textbf{Languages:} Python, SQL, R, VBA, Java, C++, C\#, TypeScript, JavaScript, Bash, C, Go, Rust, Kotlin, Swift, PowerShell, PHP, HTML, CSS
+            \item \textbf{Languages:} Python, SQL, R, VBA, Java, C\#, TypeScript, JavaScript, Bash, C++, C, PowerShell, HTML/CSS
 
             \item \textbf{Statistics \& ML:} Regression, Lasso/Ridge, Time Series (ARIMA), Random Forests, Boosting, PCA, Clustering, Cross-Validation
 
@@ -197,7 +197,9 @@
 
             \item \textbf{Data \& BI:} Databricks, Snowflake, Spark, PostgreSQL, MySQL, SQLite, MongoDB, Elasticsearch, Redis, Tableau, Power BI, Excel, Salesforce
 
-            \item \textbf{Tools:} Jupyter, Git, GitHub Actions, Docker, AWS, Azure, GCP, Claude API, MCP, Linux, Cloudflare Workers, Jira, Agile
+            \item \textbf{Tools:} Jupyter, Git, GitHub Actions, Docker, AWS, Azure, GCP, Claude API, MCP, Linux, Cloudflare Workers, Selenium, Playwright, Jira
+
+            \item \textbf{Practices:} ETL Pipelines, Data Quality Monitoring, REST APIs, CI/CD, Unit Testing, Data Cleaning, Data Visualization, EDA, Agile/Scrum
         \end{highlights}
 
         \end{onecolentry}
@@ -211,9 +213,7 @@
     \begin{onecolentry}
         \begin{highlights}
             \item Automated archival and optimization of \textbf{Salesforce} databases with \textbf{Python} and \textbf{Selenium}, freeing \textbf{520 GB} of storage across 3 databases.
-            \item Mass-deployed \textbf{MS Office 365} to \textbf{100+ computers} via automation scripts, cutting setup time by \textbf{85\%}, and coordinated client scheduling through \textbf{OneDesk} and \textbf{Outlook} alongside live feature demonstrations.
-            \item Onboarded \textbf{40+ staff} across \textbf{6 departments}, including setting up accounts in \textbf{AD}, managing \textbf{SharePoint} and Shared \textbf{OneDrive} permissions, and deploying Windows laptops with standardized imaging, \textbf{Fortinet FortiClient} VPN access, and asset tracking.
-            \item Administered IT infrastructure across \textbf{Active Directory}, \textbf{Entra ID}, \textbf{Intune}, \textbf{Azure}, \textbf{Hyper-V}, and managed \textbf{4 Windows servers}, resolving \textbf{25+ tickets weekly} and supporting day-to-day systems operations.
+            \item Administered \textbf{Azure}, \textbf{Entra ID}, \textbf{Intune}, \textbf{Active Directory}, and \textbf{4 Windows servers}; scripted \textbf{Microsoft 365} deployment to \textbf{100+ computers} (\textbf{85\%} faster setup), onboarded \textbf{40+ staff}, and resolved \textbf{25+ tickets weekly}.
         \end{highlights}
     \end{onecolentry}
     \vspace{0.2 cm}
@@ -223,9 +223,10 @@
     \vspace{0.10 cm}
     \begin{onecolentry}
         \begin{highlights}
-            \item Implemented and iteratively improved MS Excel Macros using \textbf{VBA} to automate tasks and generate data visuals, saving \textbf{150+ hours} of repetitive work annually.
-            \item Built an automated data pipeline into a \textbf{Databricks} SQL server, improving \textbf{KPI dashboard} generation efficiency and enabling \textbf{ML-based anomaly and data quality detection}.
-            \item Fixed \textbf{12 bugs} present in the Java-based report-generator \textbf{METRIX}, improving app efficiency and increasing productivity by \textbf{33\%}.
+            \item Automated recurring reports and data visuals with \textbf{Excel VBA} macros, saving \textbf{150+ hours} of manual work annually.
+            \item Built the team's first automated \textbf{ETL pipeline} in \textbf{Python}, scheduled weekly, consolidating \textbf{30 Excel workbooks} into \textbf{Databricks SQL}.
+            \item Delivered \textbf{KPI dashboards} in \textbf{Databricks} and \textbf{Tableau}, plus \textbf{PowerPoint} charts, that project managers and program leads used for decisions, with \textbf{anomaly and data quality detection} in Databricks.
+            \item Debugged and fixed \textbf{12 bugs} in \textbf{METRIX}, an internal \textbf{Java} report generator, cutting report generation time by \textbf{67\%}.
         \end{highlights}
     \end{onecolentry}
         \vspace{0.2 cm}
@@ -236,21 +237,10 @@
     \begin{onecolentry}
         \begin{highlights}
             \item Conducted weekly labs and tutorials for \textbf{150+ students} across introductory, intermediate, and upper-year algorithms courses.
-            \item Received a \textbf{99.5\% favourable rating} from students for clarity of explanations and approachability.
+            \item Received a \textbf{99.5\% favourable rating} from students for clarity of explanations and approachability, across all courses taught.
         \end{highlights}
     \end{onecolentry}
-    \vspace{0.2 cm}
-    \begin{twocolentry}{May 2022 – Sep 2022}
-        \textbf{IT Technician}, Rootnet Solutions
-    \end{twocolentry}
-    \vspace{0.10 cm}
-    \begin{onecolentry}
-        \begin{highlights}
-            \item Deployed \textbf{200+ laptops and desktops} successfully to \textbf{5 Air Canada offices}, including \textbf{YYZ International Airport}.
-            \item Served as the primary point of contact for \textbf{Air Canada YYZ Branch} for technology installations, relocation, expansions, and modifications.
-        \end{highlights}
-    \end{onecolentry}
-
+    
     
     \section{Projects}
 
@@ -264,10 +254,27 @@
                 \item Built a daily \textbf{ETL pipeline} scraping \textbf{159 company career sites} with \textbf{Python} and \textbf{Playwright} into \textbf{PostgreSQL}.
                 \item Kept data clean with \textbf{idempotent upserts} on deterministic IDs, per-host rate limiting, and run logs that flag failed or empty scrapes.
                 \item Scored each posting \textbf{0--100} for resume fit with an \textbf{LLM}, extracting matched and missing skills as structured output, and cached scores by a hash of resume, model, and prompt version to avoid re-scoring.
+                \item Deployed with \textbf{Docker Compose} via \textbf{GitHub Actions} \textbf{CI/CD}, serving listings through a \textbf{Next.js} app with filters and applied-job tracking.
+            \end{highlights}
+        \end{onecolentry}
+
+                \vspace{0.2 cm}
+
+        \begin{twocolentry}
+        {\href{https://github.com/ayushtvora/life-organizer-api}{GitHub: life-organizer-api}}
+            \textbf{Life Organizer API} - ASP.NET Core (.NET 10), Claude API, Google Calendar API, Docker
+        \end{twocolentry}
+        \vspace{0.10 cm}
+        \begin{onecolentry}
+            \begin{highlights}
+                \item Built a \textbf{REST API} behind an iPhone Shortcut that turns notes like ``meeting 4-5pm wed'' into \textbf{Google Calendar} events or \textbf{Todoist} tasks.
+                \item Designed a hybrid parser: deterministic date rules first, with an \textbf{LLM} fallback (\textbf{Claude API}, structured JSON) when confidence is low.
+                \item Wrote \textbf{45+ xUnit tests} and a \textbf{GitHub Actions} CI/CD pipeline deploying a \textbf{Docker} image to a home server behind \textbf{Cloudflare Tunnel}.
             \end{highlights}
         \end{onecolentry}
 
         \vspace{0.2 cm}
+
 
         \begin{twocolentry}
         {\href{https://github.com/ayushtvora/stat-443-project}{GitHub: stat-443-project}}
@@ -316,6 +323,7 @@
         \begin{onecolentry}
             \begin{highlights}
                 \item \textbf{Courses:} Machine Learning, Statistical Learning, Statistical Inference, Statistical Modelling, Databases, Algorithms, Operating Systems
+                \item \textbf{Certifications:} AWS Certified Cloud Practitioner (expected Jan 2027), AWS Certified AI Practitioner (expected Feb 2027)
             \end{highlights}
         \end{onecolentry}
 
